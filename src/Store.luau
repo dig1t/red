@@ -337,6 +337,7 @@ end
 	```
 
 	@within Store
+	@function dispatch
 	@param target Player | { Player } | true
 	@param action Types.Action<any>
 ]=]
